@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+#word {
+    font-size: 2rem;
+    margin: 20px;
+    color: #34d399;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    text-align: center;
+}
+
+.stats {
+    margin: 20px;
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.correct {
+    background: #34d399;
+}
+
+.wrong {
+    background: #ef4444;
+}
